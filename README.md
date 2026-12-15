@@ -106,6 +106,16 @@ The function accepts the same options as [`readFile.sync()`][@stdlib/fs/read-fil
 
 <!-- /.usage -->
 
+<section class="notes">
+
+## Notes
+
+-   The difference between `readFileList.sync()` and [`fs.readFileSync()`][node-fs] is that [`fs.readFileSync()`][node-fs] will throw if an `error` is encountered (e.g., if given a non-existent `path`) and this API will return an `error`. If an `error` is encountered when reading a file in a file list, the API returns that `error` and does not return the contents of any previously read files.
+
+</section>
+
+<!-- /.notes -->
+
 <section class="examples">
 
 ## Examples
@@ -307,6 +317,8 @@ Copyright &copy; 2016-2026. The Stdlib [Authors][stdlib-authors].
 [stdlib-license]: https://raw.githubusercontent.com/stdlib-js/fs-read-file-list/main/LICENSE
 
 [@stdlib/fs/read-file]: https://github.com/stdlib-js/fs-read-file
+
+[node-fs]: https://nodejs.org/api/fs.html
 
 [node-buffer]: https://nodejs.org/api/buffer.html
 
