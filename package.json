@@ -40,6 +40,7 @@
     "url": "https://github.com/stdlib-js/stdlib/issues"
   },
   "dependencies": {
+    "@stdlib/array-nulls": "github:stdlib-js/array-nulls#main",
     "@stdlib/assert-is-function": "^0.2.3",
     "@stdlib/assert-is-string": "^0.2.3",
     "@stdlib/assert-is-string-array": "^0.2.3",
